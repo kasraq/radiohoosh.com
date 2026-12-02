@@ -18,6 +18,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## English episodes
 
+- [Amazon Ergo: Amazon's First Open-Weight AI Model You Can Download](https://share.transistor.fm/s/b8206bba): Amazon released Ergo, its first AI model with downloadable weights that anyone can run on their own computers. We look at what it is and why it matters. (2026-12-02)
 - [TrojanMaxxing: Hidden Backdoor Written Straight Into AI Model Weights](https://share.transistor.fm/s/5d25a4ae): Researchers show how to plant a hidden backdoor in a multimodal AI model in a single step, by editing its internal numbers directly instead of retraining it. (2026-11-30)
 - [Diseases Cured by AI: Tracker Site Sparks Debate on Medical Claims](https://share.transistor.fm/s/e9d551da): A new website lists diseases where AI is said to have helped find a cure or treatment. On Hacker News, commenters debated which entries are real breakthroughs and which give AI too much credit. (2026-11-27)
 - [Riemann Hypothesis and AI: What the Reported Proof Really Means](https://share.transistor.fm/s/fc4f4dcf): What is the Riemann Hypothesis, the 160-year-old puzzle about prime numbers? We look at reports that AI helped find a proof, what the AI actually did, and how mathematicians check a proof. (2026-11-25)
@@ -69,6 +70,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## Farsi episodes
 
+- [Amazon Ergo: اولین مدل هوش مصنوعی باز Amazon که می‌شود دانلود کرد](https://share.transistor.fm/s/816c229e): Amazon مدل Ergo را منتشر کرد؛ اولین مدل هوش مصنوعی این شرکت که وزن‌هایش را هر کسی می‌تواند دانلود کند و روی کامپیوتر خودش اجرا کند. (2026-12-02)
 - [TrojanMaxxing: کاشت در پشتی پنهان در مدل هوش مصنوعی با ویرایش وزن‌ها](https://share.transistor.fm/s/70212a1f): پژوهشگران نشان داده‌اند که می‌شود فقط در یک مرحله و بدون آموزش دوباره، با دست‌کاری مستقیم اعداد درونی یک مدل هوش مصنوعی چندوجهی، یک در پشتی پنهان در آن کار گذاشت. (2026-11-30)
 - [هوش مصنوعی و درمان بیماری‌ها: سایت Diseases Cured by AI زیر ذره‌بین](https://share.transistor.fm/s/02d9c352): یک وب‌سایت تازه فهرستی از بیماری‌هایی نگه می‌دارد که گفته می‌شود هوش مصنوعی به یافتن درمانشان کمک کرده است. کاربران Hacker News بحث کردند کدام مورد پیشرفت واقعی پزشکی است و کدام سهم AI را بزرگ‌نمایی می‌کند. (2026-11-27)
 - [فرضیه ریمان و هوش مصنوعی: ماجرای اثبات و سهم واقعی AI](https://share.transistor.fm/s/f99a3da1): فرضیه ریمان، معمای ۱۶۰ ساله درباره پخش‌شدن اعداد اول، چیست؟ گزارش‌های کمک هوش مصنوعی به اثبات آن را بررسی می‌کنیم و می‌گوییم ریاضیدان‌ها چطور یک اثبات را می‌سنجند. (2026-11-25)

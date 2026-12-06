@@ -18,6 +18,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## English episodes
 
+- [Make Me a Million-Bench: AI Agents Try to Build Real Companies](https://share.transistor.fm/s/8b9b3c65): Andon Labs launched Make Me a Million-Bench, a benchmark where AI agents try to start and run real businesses in the real world, to see how far AI can get at earning money on its own. (2026-12-06)
 - [Anthropic study: Wellbeing and AI use among 2,000 Claude users](https://share.transistor.fm/s/37b8e4e1): Two hosts walk through Anthropic's study of 2,000 Claude users and what it says about the link between using an AI assistant and personal wellbeing. (2026-12-04)
 - [OpenAI AI Alignment: How It Tests Models and What the Checks Miss](https://share.transistor.fm/s/9782e4be): OpenAI explained how it tests whether its AI models follow human intentions and values, using fixed tests, monitoring and red teams, and admitted what each method can miss. (2026-12-04)
 - [Post-Quantum Cryptography: NSA and AI Labs Urge Immediate Switch](https://share.transistor.fm/s/637be2d8): The NSA tells organizations to move to post-quantum encryption right away, and Anthropic, OpenAI, Google, Apple, Microsoft, Cloudflare and Oracle back the call in a joint statement. (2026-12-03)
@@ -73,6 +74,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## Farsi episodes
 
+- [Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟](https://share.transistor.fm/s/c0f6c428): شرکت Andon Labs بنچمارکی به نام Make Me a Million-Bench راه انداخته که در آن ایجنت‌های هوش مصنوعی باید در دنیای واقعی، نه شبیه‌سازی، کسب‌وکار راه بیندازند و پول دربیاورند. (2026-12-06)
 - [Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude](https://share.transistor.fm/s/e2c0d61b): در این قسمت پژوهش تازه Anthropic روی ۲۰۰۰ کاربر Claude را بررسی می‌کنیم و می‌بینیم استفاده از دستیار هوش مصنوعی چه ارتباطی با حال و بهزیستی آدم‌ها دارد. (2026-12-04)
 - [OpenAI چگونه هم‌ترازی هوش مصنوعی را می‌سنجد و کجا کم می‌آورد](https://share.transistor.fm/s/ec4b3acc): OpenAI توضیح داده که چطور می‌سنجد مدل‌هایش از نیت‌ها و ارزش‌های انسانی پیروی می‌کنند؛ با آزمون‌های ثابت، نظارت بر مدل و تیم‌هایی که عمداً آن را فریب می‌دهند، و اینکه هر روش چه چیزهایی را نمی‌بیند. (2026-12-04)
 - [رمزنگاری پساکوانتومی: هشدار NSA و غول‌های فناوری برای گذار فوری](https://share.transistor.fm/s/f123c9d1): آژانس امنیت ملی آمریکا (NSA) از سازمان‌ها خواسته فوراً به رمزنگاری پساکوانتومی مهاجرت کنند و Anthropic، OpenAI، Google، Apple، Microsoft، Cloudflare و Oracle در بیانیه‌ای مشترک از این درخواست حمایت کرده‌اند. (2026-12-03)

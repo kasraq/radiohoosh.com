@@ -1,6 +1,6 @@
 # Radio Hoosh
 
-> AI and technology, explained in conversation. — an AI-generated podcast in English and Farsi (فارسی).
+> AI and technology, explained in conversation. — an AI-generated podcast in English, Farsi (فارسی) and Spanish (Español).
 
 Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial intelligence and technology, in English and in Farsi.
 
@@ -10,11 +10,14 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 - [About (English)](https://radiohoosh.com/about.html)
 - [Farsi episodes](https://radiohoosh.com/fa/)
 - [About (Farsi)](https://radiohoosh.com/fa/about.html)
+- [Spanish episodes](https://radiohoosh.com/es/)
+- [About (Spanish)](https://radiohoosh.com/es/about.html)
 
 ## Feeds
 
 - [English RSS feed](https://feeds.transistor.fm/radio-hoosh-ai-deep-dives)
 - [Farsi RSS feed](https://feeds.transistor.fm/66797f97-a07e-480a-978d-c1027ff4a525)
+- [Spanish RSS feed](https://feeds.transistor.fm/radio-hoosh-ia-a-fondo)
 
 ## English episodes
 
@@ -129,3 +132,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 - [هوش مصنوعی و ۲۰۰ هزار شغل ازدست‌رفته در رسانه، فیلم و هنر آمریکا](https://share.transistor.fm/s/f16b52fb): آمریکا حدود ۲۰۰ هزار شغل در رسانه، سینما و هنر را از دست داده است. در این قسمت می‌پرسیم هوش مصنوعی چه سهمی در این کاهش دارد. (2026-10-25)
 - [World Model برای GUI Agentها: تشخیص صفحه‌های اشتباه و ربوده‌شده](https://share.transistor.fm/s/90850316): یک World Model شرطی بر کنش و بدون دیکودر، بازنمایی صفحه‌ی بعدی را پیش‌بینی می‌کند تا ایجنت رابط کاربری بعد از هر قدم بفهمد به صفحه‌ی درست رسیده یا صفحه‌اش ربوده شده است. (2026-10-25)
 - [Kimi K3.1 Pro و موج تازه مدل‌ها: Dessa و Granite Speech 5.0](https://share.transistor.fm/s/ca635e9b): Moonshot AI با Kimi K3.1 Pro و نسخه‌ی سریع‌تر Highspeed به رده‌ی برتر بنچمارک‌ها نزدیک شده است. Block هم مدل گفتگوی Dessa را فقط با گفتار آموزش داده و IBM نسخه‌ی Granite Speech 5.0 را منتشر کرده است. (2026-10-25)
+
+## Spanish episodes
+
+No episodes yet.

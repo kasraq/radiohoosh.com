@@ -41,7 +41,7 @@ module.exports = async (req, res) => {
     // The form says the hosts may say the name on the show; older forms promised they would
     // not, so only a form that sends on_air=1 lets the episode thank the listener by name.
     on_air: body.on_air === "1",
-    lang: body.lang === "fa" ? "fa" : "en",
+    lang: ["fa", "es"].includes(body.lang) ? body.lang : "en",
     at: new Date().toISOString(),
   };
   try {

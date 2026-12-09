@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1F2C6A">
+<title>Sugiere un tema · Radio Hoosh</title>
+<meta name="description" content="¿Qué deberíamos explorar ahora? Cuéntanos el tema de IA o tecnología que quieres entender y quizá hagamos un episodio sobre él. Si lo hacemos, los presentadores te darán las gracias en el programa, con tu nombre si nos lo dejas abajo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radio Hoosh">
+<meta property="og:title" content="Sugiere un tema · Radio Hoosh">
+<meta property="og:description" content="¿Qué deberíamos explorar ahora? Cuéntanos el tema de IA o tecnología que quieres entender y quizá hagamos un episodio sobre él. Si lo hacemos, los presentadores te darán las gracias en el programa, con tu nombre si nos lo dejas abajo.">
+<meta property="og:url" content="https://radiohoosh.com/es/suggest.html">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://radiohoosh.com/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radio Hoosh">
+<meta name="twitter:image" content="https://radiohoosh.com/share-en.png">
+<link rel="canonical" href="https://radiohoosh.com/es/suggest.html">
+<link rel="alternate" hreflang="en" href="https://radiohoosh.com/suggest.html">
+<link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/suggest.html">
+<link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/suggest.html">
+<link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/suggest.html">
+<link rel="alternate" type="application/rss+xml" title="Radio Hoosh" href="https://feeds.transistor.fm/radio-hoosh-ia-a-fondo">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="./"><svg class="mark" viewBox="-1 0 94 100" width="47" height="50" aria-hidden="true" focusable="false"><path d="M41 0A42 42 0 0 0 41 84Z" fill="#F5EDE0"/><path d="M51 16A42 42 0 0 1 51 100Z" fill="#F2A63C"/></svg><span>Radio Hoosh</span></a>
+<nav><a href="./">Episodios</a><a href="suggest.html" aria-current="page">Sugiere un tema</a><a href="about.html">Acerca de</a><a class="switch" href="../suggest.html" lang="en" hreflang="en">English</a><a class="switch" href="../fa/suggest.html" lang="fa" hreflang="fa">فارسی</a></nav>
+</header>
+<main>
+<section class="suggest"><h1>Sugiere un tema</h1><p>¿Qué deberíamos explorar ahora? Cuéntanos el tema de IA o tecnología que quieres entender y quizá hagamos un episodio sobre él. Si lo hacemos, los presentadores te darán las gracias en el programa, con tu nombre si nos lo dejas abajo.</p><form id="suggest-form" class="suggest-form" autocomplete="off" data-sending="Enviando…" data-thanks="¡Gracias! Leemos todas las sugerencias." data-error="Lo sentimos, no se ha podido enviar. Inténtalo de nuevo más tarde." data-too-many="Ya has enviado varias sugerencias; inténtalo de nuevo dentro de una hora."><input type="hidden" name="lang" value="es"><input type="hidden" name="on_air" value="1"><label for="topic">Tema</label><input id="topic" name="topic" required minlength="3" maxlength="200" placeholder="p. ej., ¿Cómo aprenden a razonar los modelos de IA?"><label for="details">Lo que quieras que tratemos (opcional)</label><textarea id="details" name="details" rows="4" maxlength="1000"></textarea><label for="name">Tu nombre de pila o un apodo (opcional; los presentadores pueden decirlo en el programa)</label><input id="name" name="name" maxlength="60"><div class="trap" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><p class="note">Por favor, no incluyas datos personales. Las sugerencias solo se guardan para elegir los temas de los episodios.</p><button type="submit" class="btn">Enviar</button><p class="result" role="status" aria-live="polite"></p></form><p><a class="btn ghost" href="https://x.com/intent/post?text=%40radiohoosh_en+Idea+de+tema+para+Radio+Hoosh%3A+" target="_blank" rel="noopener">O sugiérelo en X</a></p></section><script>
+(function () {
+  var form = document.getElementById("suggest-form");
+  var result = form.querySelector(".result");
+  var button = form.querySelector("button");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    button.disabled = true;
+    result.textContent = form.dataset.sending;
+    fetch("/api/suggest", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (r) {
+      if (r.ok) { form.reset(); result.textContent = form.dataset.thanks; }
+      else { result.textContent = r.status === 429 ? form.dataset.tooMany : form.dataset.error; }
+    }).catch(function () {
+      result.textContent = form.dataset.error;
+    }).then(function () { button.disabled = false; });
+  });
+})();
+</script>
+</main>
+<footer>
+<p>Los episodios se generan con IA mediante Google NotebookLM.</p>
+<p class="rss">RSS: <a href="https://feeds.transistor.fm/radio-hoosh-ia-a-fondo" rel="noopener" dir="ltr">https://feeds.transistor.fm/radio-hoosh-ia-a-fondo</a></p>
+<p>© 2026 Radio Hoosh</p>
+</footer>
+</body>
+</html>

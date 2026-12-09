@@ -5,18 +5,21 @@
 <lastmod>2026-12-09</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/"/>
 </url>
 <url>
 <loc>https://radiohoosh.com/about.html</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/about.html"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/about.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/about.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/about.html"/>
 </url>
 <url>
 <loc>https://radiohoosh.com/suggest.html</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/suggest.html"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/suggest.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/suggest.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/suggest.html"/>
 </url>
 <url>
@@ -24,18 +27,42 @@
 <lastmod>2026-12-09</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/"/>
 </url>
 <url>
 <loc>https://radiohoosh.com/fa/about.html</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/about.html"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/about.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/about.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/about.html"/>
 </url>
 <url>
 <loc>https://radiohoosh.com/fa/suggest.html</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/suggest.html"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/suggest.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/suggest.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/suggest.html"/>
+</url>
+<url>
+<loc>https://radiohoosh.com/es/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
+<xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/"/>
+</url>
+<url>
+<loc>https://radiohoosh.com/es/about.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/about.html"/>
+<xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/about.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/about.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/about.html"/>
+</url>
+<url>
+<loc>https://radiohoosh.com/es/suggest.html</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/suggest.html"/>
+<xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/suggest.html"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/suggest.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/suggest.html"/>
 </url>
 </urlset>

@@ -32,7 +32,7 @@
 <body>
 <header class="top">
 <a class="brand" href="./"><svg class="mark" viewBox="-1 0 94 100" width="47" height="50" aria-hidden="true" focusable="false"><path d="M41 0A42 42 0 0 0 41 84Z" fill="#F5EDE0"/><path d="M51 16A42 42 0 0 1 51 100Z" fill="#F2A63C"/></svg><span>Radio Hoosh</span></a>
-<nav><a href="./">Episodios</a><a href="suggest.html">Sugiere un tema</a><a href="about.html" aria-current="page">Acerca de</a><a class="switch" href="../about.html" lang="en" hreflang="en">English</a><a class="switch" href="../fa/about.html" lang="fa" hreflang="fa">فارسی</a></nav>
+<nav><a href="./">Episodios</a><a href="suggest.html">Sugiere un tema</a><a href="about.html" aria-current="page">Acerca de</a><details class="languages"><summary aria-label="Idioma: Español"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></svg><span>Español</span></summary><ul><li><a href="../about.html" lang="en" hreflang="en"><bdi>English</bdi></a></li><li><a href="../fa/about.html" lang="fa" hreflang="fa"><bdi>فارسی</bdi></a></li><li><a href="about.html" lang="es" hreflang="es" aria-current="true"><bdi>Español</bdi></a></li></ul></details></nav>
 </header>
 <main>
 <section class="about"><h1>Acerca de</h1><p>Radio Hoosh («hoosh» significa inteligencia en persa) es un pódcast sobre inteligencia artificial y tecnología.</p><p>Cada día elijo los temas de IA y tecnología más importantes, entre las noticias, los artículos de investigación y la comunidad de desarrolladores. Cada uno se convierte en una conversación hecha con Google NotebookLM.</p><p>Los episodios se generan con IA: las voces y la conversación las produce la IA a partir de las fuentes enlazadas en cada episodio. Comprueba esas fuentes antes de fiarte de un detalle.</p></section><section class="about whois"><h2><code dir="ltr">$ whois radiohoosh</code></h2><p>Soy Kasra Qasempour. Desde hace un tiempo, NotebookLM es una de mis principales formas de aprender algo nuevo: le doy artículos y textos sobre un tema y escucho la conversación mientras paseo o voy de camino. Después de unas semanas haciéndolo a mano, lo automaticé. Ahora la IA encuentra las fuentes, crea los episodios, escribe las descripciones y los publica; yo elijo los temas. Es mi forma de aprender y un pequeño experimento sobre hasta dónde puede llegar hoy una cadena de IA de principio a fin.</p><p>Puedes escribirme en <a href="https://www.linkedin.com/in/kasraq" rel="noopener">LinkedIn</a> o a <a href="mailto:radiohoosh@gmail.com" dir="ltr">radiohoosh@gmail.com</a>.</p></section>
@@ -42,5 +42,20 @@
 <p class="rss">RSS: <a href="https://feeds.transistor.fm/radio-hoosh-ia-a-fondo" rel="noopener" dir="ltr">https://feeds.transistor.fm/radio-hoosh-ia-a-fondo</a></p>
 <p>© 2026 Radio Hoosh</p>
 </footer>
+<script>
+(function () {
+  var menu = document.querySelector("details.languages");
+  if (!menu) return;
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
+  document.addEventListener("click", function (ev) {
+    if (menu.open && !menu.contains(ev.target)) menu.open = false;
+  });
+})();
+</script>
 </body>
 </html>

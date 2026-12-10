@@ -32,7 +32,7 @@
 <body>
 <header class="top">
 <a class="brand" href="./"><svg class="mark" viewBox="-1 0 94 100" width="47" height="50" aria-hidden="true" focusable="false"><path d="M41 0A42 42 0 0 0 41 84Z" fill="#F5EDE0"/><path d="M51 16A42 42 0 0 1 51 100Z" fill="#F2A63C"/></svg><span>Radio Hoosh</span></a>
-<nav><a href="./" aria-current="page">Episodios</a><a href="suggest.html">Sugiere un tema</a><a href="about.html">Acerca de</a><a class="switch" href="../" lang="en" hreflang="en">English</a><a class="switch" href="../fa/" lang="fa" hreflang="fa">فارسی</a></nav>
+<nav><a href="./" aria-current="page">Episodios</a><a href="suggest.html">Sugiere un tema</a><a href="about.html">Acerca de</a><details class="languages"><summary aria-label="Idioma: Español"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></svg><span>Español</span></summary><ul><li><a href="../" lang="en" hreflang="en"><bdi>English</bdi></a></li><li><a href="../fa/" lang="fa" hreflang="fa"><bdi>فارسی</bdi></a></li><li><a href="./" lang="es" hreflang="es" aria-current="true"><bdi>Español</bdi></a></li></ul></details></nav>
 </header>
 <main>
 <section class="hero"><svg class="mark" viewBox="-1 0 94 100" width="47" height="50" aria-hidden="true" focusable="false"><path d="M41 0A42 42 0 0 0 41 84Z" fill="#F5EDE0"/><path d="M51 16A42 42 0 0 1 51 100Z" fill="#F2A63C"/></svg><h1>Radio Hoosh</h1><p class="tagline">La IA y la tecnología, explicadas en una conversación.</p><p class="cta">¿Tienes un tema que te gustaría que exploráramos? <a href="suggest.html">Sugiere un tema</a></p></section><section class="episodes" id="episodes"><h2>Episodios</h2><article class="episode"><time datetime="2026-12-10T10:18+01:00" dir="ltr">jue 10 dic 2026, 10:18</time><h3>ICEBERG: la IA del MIT que ayuda a identificar moléculas desconocidas</h3><p>Investigadores del MIT crearon ICEBERG, un modelo de IA que predice cómo se fragmentan las moléculas para ayudar a los científicos a identificar compuestos desconocidos. El estudio se publicó en Nature Methods.</p><div class="actions"><a class="btn" href="https://share.transistor.fm/s/43b759e0" target="_blank" rel="noopener noreferrer">Escuchar</a></div></article></section>
@@ -42,5 +42,20 @@
 <p class="rss">RSS: <a href="https://feeds.transistor.fm/radio-hoosh-ia-a-fondo" rel="noopener" dir="ltr">https://feeds.transistor.fm/radio-hoosh-ia-a-fondo</a></p>
 <p>© 2026 Radio Hoosh</p>
 </footer>
+<script>
+(function () {
+  var menu = document.querySelector("details.languages");
+  if (!menu) return;
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
+  document.addEventListener("click", function (ev) {
+    if (menu.open && !menu.contains(ev.target)) menu.open = false;
+  });
+})();
+</script>
 </body>
 </html>

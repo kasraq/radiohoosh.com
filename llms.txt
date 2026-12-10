@@ -1,8 +1,8 @@
 # Radio Hoosh
 
-> AI and technology, explained in conversation. — an AI-generated podcast in English, Farsi (فارسی) and Spanish (Español).
+> AI and technology, explained in conversation. — an AI-generated podcast in English, Farsi (فارسی), Spanish (Español) and German (Deutsch).
 
-Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial intelligence and technology, in English, Farsi and Spanish.
+Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial intelligence and technology, in English, Farsi, Spanish and German.
 
 ## Pages
 
@@ -12,12 +12,15 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 - [About (Farsi)](https://radiohoosh.com/fa/about.html)
 - [Spanish episodes](https://radiohoosh.com/es/)
 - [About (Spanish)](https://radiohoosh.com/es/about.html)
+- [German episodes](https://radiohoosh.com/de/)
+- [About (German)](https://radiohoosh.com/de/about.html)
 
 ## Feeds
 
 - [English RSS feed](https://feeds.transistor.fm/radio-hoosh-ai-deep-dives)
 - [Farsi RSS feed](https://feeds.transistor.fm/66797f97-a07e-480a-978d-c1027ff4a525)
 - [Spanish RSS feed](https://feeds.transistor.fm/radio-hoosh-ia-a-fondo)
+- [German RSS feed](https://feeds.transistor.fm/radio-hoosh-ki-im-fokus)
 
 ## English episodes
 
@@ -138,3 +141,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 ## Spanish episodes
 
 - [ICEBERG: la IA del MIT que ayuda a identificar moléculas desconocidas](https://share.transistor.fm/s/43b759e0): Investigadores del MIT crearon ICEBERG, un modelo de IA que predice cómo se fragmentan las moléculas para ayudar a los científicos a identificar compuestos desconocidos. El estudio se publicó en Nature Methods. (2026-12-10)
+
+## German episodes
+
+No episodes yet.

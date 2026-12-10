@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1F2C6A">
+<title>Thema vorschlagen · Radio Hoosh</title>
+<meta name="description" content="Was sollen wir als Nächstes erkunden? Nenn uns das KI- oder Tech-Thema, das du verstehen möchtest, und vielleicht machen wir eine Episode daraus. Wenn ja, bedanken sich die Hosts in der Sendung bei dir, mit Namen, wenn du unten einen angibst.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radio Hoosh">
+<meta property="og:title" content="Thema vorschlagen · Radio Hoosh">
+<meta property="og:description" content="Was sollen wir als Nächstes erkunden? Nenn uns das KI- oder Tech-Thema, das du verstehen möchtest, und vielleicht machen wir eine Episode daraus. Wenn ja, bedanken sich die Hosts in der Sendung bei dir, mit Namen, wenn du unten einen angibst.">
+<meta property="og:url" content="https://radiohoosh.com/de/suggest.html">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://radiohoosh.com/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radio Hoosh">
+<meta name="twitter:image" content="https://radiohoosh.com/share-en.png">
+<link rel="canonical" href="https://radiohoosh.com/de/suggest.html">
+<link rel="alternate" hreflang="en" href="https://radiohoosh.com/suggest.html">
+<link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/suggest.html">
+<link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/suggest.html">
+<link rel="alternate" hreflang="de" href="https://radiohoosh.com/de/suggest.html">
+<link rel="alternate" hreflang="x-default" href="https://radiohoosh.com/suggest.html">
+<link rel="alternate" type="application/rss+xml" title="Radio Hoosh" href="https://feeds.transistor.fm/radio-hoosh-ki-im-fokus">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="./"><svg class="mark" viewBox="-1 0 94 100" width="47" height="50" aria-hidden="true" focusable="false"><path d="M41 0A42 42 0 0 0 41 84Z" fill="#F5EDE0"/><path d="M51 16A42 42 0 0 1 51 100Z" fill="#F2A63C"/></svg><span>Radio Hoosh</span></a>
+<nav><a href="./">Episoden</a><a href="suggest.html" aria-current="page">Thema vorschlagen</a><a href="about.html">Über</a><details class="languages"><summary aria-label="Sprache: Deutsch"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></svg><span>Deutsch</span></summary><ul><li><a href="../suggest.html" lang="en" hreflang="en"><bdi>English</bdi></a></li><li><a href="../fa/suggest.html" lang="fa" hreflang="fa"><bdi>فارسی</bdi></a></li><li><a href="../es/suggest.html" lang="es" hreflang="es"><bdi>Español</bdi></a></li><li><a href="suggest.html" lang="de" hreflang="de" aria-current="true"><bdi>Deutsch</bdi></a></li></ul></details></nav>
+</header>
+<main>
+<section class="suggest"><h1>Thema vorschlagen</h1><p>Was sollen wir als Nächstes erkunden? Nenn uns das KI- oder Tech-Thema, das du verstehen möchtest, und vielleicht machen wir eine Episode daraus. Wenn ja, bedanken sich die Hosts in der Sendung bei dir, mit Namen, wenn du unten einen angibst.</p><form id="suggest-form" class="suggest-form" autocomplete="off" data-sending="Wird gesendet…" data-thanks="Danke! Wir lesen jeden Vorschlag." data-error="Das hat leider nicht geklappt. Bitte versuch es später noch einmal." data-too-many="Du hast schon mehrere Vorschläge geschickt; bitte versuch es in einer Stunde noch einmal."><input type="hidden" name="lang" value="de"><input type="hidden" name="on_air" value="1"><label for="topic">Thema</label><input id="topic" name="topic" required minlength="3" maxlength="200" placeholder="z. B. Wie lernen KI-Modelle zu schlussfolgern?"><label for="details">Was wir behandeln sollen (optional)</label><textarea id="details" name="details" rows="4" maxlength="1000"></textarea><label for="name">Dein Vorname oder ein Spitzname (optional; die Hosts nennen ihn vielleicht in der Sendung)</label><input id="name" name="name" maxlength="60"><div class="trap" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><p class="note">Bitte gib keine persönlichen Daten an. Vorschläge werden nur gespeichert, um Themen für Episoden auszuwählen.</p><button type="submit" class="btn">Senden</button><p class="result" role="status" aria-live="polite"></p></form><p><a class="btn ghost" href="https://x.com/intent/post?text=%40radiohoosh_en+Themenidee+f%C3%BCr+Radio+Hoosh%3A+" target="_blank" rel="noopener">Oder schlag es auf X vor</a></p></section><script>
+(function () {
+  var form = document.getElementById("suggest-form");
+  var result = form.querySelector(".result");
+  var button = form.querySelector("button");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    button.disabled = true;
+    result.textContent = form.dataset.sending;
+    fetch("/api/suggest", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    }).then(function (r) {
+      if (r.ok) { form.reset(); result.textContent = form.dataset.thanks; }
+      else { result.textContent = r.status === 429 ? form.dataset.tooMany : form.dataset.error; }
+    }).catch(function () {
+      result.textContent = form.dataset.error;
+    }).then(function () { button.disabled = false; });
+  });
+})();
+</script>
+</main>
+<footer>
+<p>Die Episoden sind KI-generiert, mit Google NotebookLM.</p>
+<p class="rss">RSS: <a href="https://feeds.transistor.fm/radio-hoosh-ki-im-fokus" rel="noopener" dir="ltr">https://feeds.transistor.fm/radio-hoosh-ki-im-fokus</a></p>
+<p>© 2026 Radio Hoosh</p>
+</footer>
+<script>
+(function () {
+  var menu = document.querySelector("details.languages");
+  if (!menu) return;
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && menu.open) {
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    }
+  });
+  document.addEventListener("click", function (ev) {
+    if (menu.open && !menu.contains(ev.target)) menu.open = false;
+  });
+})();
+</script>
+</body>
+</html>

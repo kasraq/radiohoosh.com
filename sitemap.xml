@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://radiohoosh.com/</loc>
-<lastmod>2026-12-09</lastmod>
+<lastmod>2026-12-10</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>
@@ -24,7 +24,7 @@
 </url>
 <url>
 <loc>https://radiohoosh.com/fa/</loc>
-<lastmod>2026-12-09</lastmod>
+<lastmod>2026-12-10</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>
@@ -46,6 +46,7 @@
 </url>
 <url>
 <loc>https://radiohoosh.com/es/</loc>
+<lastmod>2026-12-10</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://radiohoosh.com/"/>
 <xhtml:link rel="alternate" hreflang="fa" href="https://radiohoosh.com/fa/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://radiohoosh.com/es/"/>

@@ -21,6 +21,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## English episodes
 
+- [ICEBERG: MIT's AI Model Helps Scientists Identify Unknown Molecules](https://share.transistor.fm/s/5bf23267): MIT researchers built ICEBERG, an AI model that predicts how molecules break into pieces, helping scientists match lab measurements to the right molecule. The work appeared in Nature Methods. (2026-12-10)
 - [Nano Banana 3: Google's Image Model Adds Layers and Transparency](https://share.transistor.fm/s/eb67975f): Google's Nano Banana 3 can create images with transparent backgrounds and separate layers, copy your own custom styles, and handle step-by-step edits. It is rolling out now in the Gemini app and Google Search. (2026-12-09)
 - [Make Me a Million-Bench: AI Agents Try to Build Real Companies](https://share.transistor.fm/s/8b9b3c65): Andon Labs launched Make Me a Million-Bench, a benchmark where AI agents try to start and run real businesses in the real world, to see how far AI can get at earning money on its own. (2026-12-06)
 - [Anthropic study: Wellbeing and AI use among 2,000 Claude users](https://share.transistor.fm/s/37b8e4e1): Two hosts walk through Anthropic's study of 2,000 Claude users and what it says about the link between using an AI assistant and personal wellbeing. (2026-12-04)
@@ -78,6 +79,7 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## Farsi episodes
 
+- [ICEBERG: هوش مصنوعی MIT برای شناسایی مولکول‌های ناشناخته](https://share.transistor.fm/s/d685f132): پژوهشگران MIT مدل هوش مصنوعی ICEBERG را ساخته‌اند که پیش‌بینی می‌کند هر مولکول به چه قطعاتی می‌شکند و به دانشمندان کمک می‌کند مولکول‌های ناشناخته را شناسایی کنند. (2026-12-10)
 - [Nano Banana 3؛ مدل تصویری جدید Google با لایه و پس‌زمینه شفاف](https://share.transistor.fm/s/3b4775c3): Google مدل Nano Banana 3 را معرفی کرد؛ هوش مصنوعی‌ای که تصویر با پس‌زمینه شفاف و لایه‌های جدا می‌سازد، سبک دلخواه شما را تقلید می‌کند و ویرایش مرحله‌به‌مرحله انجام می‌دهد. از امروز در Gemini و Google Search. (2026-12-09)
 - [Make Me a Million-Bench: ایجنت‌های هوش مصنوعی شرکت واقعی می‌سازند؟](https://share.transistor.fm/s/c0f6c428): شرکت Andon Labs بنچمارکی به نام Make Me a Million-Bench راه انداخته که در آن ایجنت‌های هوش مصنوعی باید در دنیای واقعی، نه شبیه‌سازی، کسب‌وکار راه بیندازند و پول دربیاورند. (2026-12-06)
 - [Anthropic: بهزیستی و استفاده از هوش مصنوعی در ۲۰۰۰ کاربر Claude](https://share.transistor.fm/s/e2c0d61b): در این قسمت پژوهش تازه Anthropic روی ۲۰۰۰ کاربر Claude را بررسی می‌کنیم و می‌بینیم استفاده از دستیار هوش مصنوعی چه ارتباطی با حال و بهزیستی آدم‌ها دارد. (2026-12-04)
@@ -135,4 +137,4 @@ Radio Hoosh ("hoosh" means intelligence in Farsi) is a podcast about artificial 
 
 ## Spanish episodes
 
-No episodes yet.
+- [ICEBERG: la IA del MIT que ayuda a identificar moléculas desconocidas](https://share.transistor.fm/s/43b759e0): Investigadores del MIT crearon ICEBERG, un modelo de IA que predice cómo se fragmentan las moléculas para ayudar a los científicos a identificar compuestos desconocidos. El estudio se publicó en Nature Methods. (2026-12-10)
